@@ -1,1 +1,1 @@
-print("Sub module 2")
+print("Module2 updated code")
